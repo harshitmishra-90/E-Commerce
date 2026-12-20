@@ -30,6 +30,6 @@ public class ProductController {
     @PostMapping("/create")
     public Product create(@Valid @RequestBody ProductRequest request)
     {
-        return productService.
+        return productService.create(request);
     }
 }
